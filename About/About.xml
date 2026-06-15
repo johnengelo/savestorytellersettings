@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>Save Storyteller Settings</name>
+  <author>VoidCreeper</author>
+  <packageId>vc.savestorytellersettings</packageId>
+  <description>Save and load named difficulty presets on the storyteller-selection screen. This removes the need to retune your Custom difficulty by hand every time you start a new game.
+
+How this works:
+- Open the storyteller-selection screen and choose the "Custom" difficulty option.
+- Use the "Save preset…" and "Load preset…" buttons in the Custom difficulty panel. These open a dedicated screen where you can save, load, overwrite, rename, and delete named presets.
+- Loading a preset fills in all the Custom sliders for you.
+- Right-click any difficulty value to type it directly, with -/+ buttons for fine adjustments, instead of just dragging the sliders.
+
+This mod is fully manual and gives on-screen feedback, so nothing is changed automatically. Presets are stored in the mod's config, not your saves. Manage them any time from the mod's settings page.
+
+Compatible with the base game and all DLCs. Requires Harmony.</description>
+  <supportedVersions>
+    <li>1.6</li>
+  </supportedVersions>
+  <modDependencies>
+    <li>
+      <packageId>brrainz.harmony</packageId>
+      <displayName>Harmony</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+      <downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases/latest</downloadUrl>
+    </li>
+  </modDependencies>
+  <loadAfter>
+    <li>brrainz.harmony</li>
+  </loadAfter>
+</ModMetaData>

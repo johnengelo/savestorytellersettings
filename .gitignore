@@ -1,0 +1,16 @@
+# Build intermediates
+[Bb]in/
+[Oo]bj/
+
+# Visual Studio / Rider / VS Code
+.vs/
+.idea/
+*.user
+*.suo
+
+# NuGet
+packages/
+
+# Noise
+Thumbs.db
+.DS_Store
